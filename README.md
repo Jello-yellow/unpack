@@ -12,11 +12,11 @@ No packages are needed. Python 3.10 or newer. Capstone is optional.
 
 ## Download
 
-`dist/unpack.exe` runs the window with no Python install. Each GitHub release
-holds the same file. Windows shows a SmartScreen warning because the build is
-not signed: choose **More info**, then **Run anyway**.
+[`dist/unpack.exe`](dist/unpack.exe) is the whole tool in one file. It needs
+no Python. Windows shows a SmartScreen warning because the build is not
+signed: choose **More info**, then **Run anyway**.
 
-To rebuild the exe, run `build_exe.bat`. It needs PyInstaller and Pillow.
+To rebuild it, run `build_exe.bat`. It needs PyInstaller and Pillow.
 
 ## Quick start
 
